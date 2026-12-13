@@ -18,5 +18,17 @@ Project thuc hanh Git va GitHub.
 
 \- Docker
 
+\## GitHub Actions
 
+
+
+Project nay duoc su dung de thuc hanh:
+
+\- Git branch
+
+\- Pull Request
+
+\- GitHub Actions
+
+\- Automatic Deployment
 
